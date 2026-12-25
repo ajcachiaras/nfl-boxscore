@@ -15,8 +15,8 @@ import dev.boxscore.nfl.ui.BoxScoreTheme
 import dev.boxscore.nfl.ui.GameScreen
 import dev.boxscore.nfl.ui.HomeScreen
 
-class App : Application() {
-    val repository: Repository by lazy { NetworkRepository(cacheDir) }
+open class App : Application() {
+    open val repository: Repository by lazy { NetworkRepository(cacheDir) }
 }
 
 class MainActivity : ComponentActivity() {
