@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.BoxScore" parent="android:Theme.Material.Light.NoActionBar" />
+    <color name="icon_bg">#0F2A43</color>
+</resources>
